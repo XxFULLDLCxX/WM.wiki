@@ -1,6 +1,6 @@
 # A Easy custom Title Bar for Tkinter on Windows 10.
 
-## Create a [venv](https://docs.python.org/3/library/venv.html#module-venv)
+## Create a [venv](https://docs.python.org/3/library/venv.html#module-venv){:target="_blank"}
 
 ## Install with pip
 ```bash
